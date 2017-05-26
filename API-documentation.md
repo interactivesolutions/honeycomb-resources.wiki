@@ -55,7 +55,7 @@
 ```
 
 # Using uploaded resource
-`POST /api/v1/resources/{id}/{width}/{height}/{option?}`
+`GET /resources/{id}/{width}/{height}/{option?}`
 
 ## URL params
 | Key | Required | Type | Example | Description |
