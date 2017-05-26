@@ -38,7 +38,7 @@
 ```json
 {
 	"id": "633ae62b-ef4b-4483-99e9-4ec9a4fcb966",
-	url": "http//domain/resources/633ae62b-ef4b-4483-99e9-4ec9a4fcb966" }
+	"url": "http//domain/resources/633ae62b-ef4b-4483-99e9-4ec9a4fcb966"
 }
 ```
 
@@ -55,3 +55,13 @@
 ```
 
 # Using uploaded resource
+`POST /api/v1/resources/{id}/{width}/{height}/{option?}`
+
+## URL params
+| Key | Required | Type | Example | Description |
+|---|---|---|---|---|
+| id | yes | string(36) | 633ae62b-ef4b-4483-99e9-4ec9a4fcb966 | Resource ID which you got when were uploading file |
+| width | optional | int(4) | 100 | Width of new thumbnail |
+| height  | optional | int(4) | 100 | Height of new thumbnail |
+| option | optional | string(3) | fit | fit - fill the whole area with image content, if this parameter will not be passed thumbnail will be scaled accordingly |
+
